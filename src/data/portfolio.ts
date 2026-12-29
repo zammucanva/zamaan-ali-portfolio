@@ -112,14 +112,6 @@ export const caseStudies: CaseStudy[] = [
     result:
       "110 of the 110 planned Reels have been created. The campaign is complete.",
     logo: "/clients/bibi-fizza-logo.jpg",
-    people: [
-      { name: "Maulana Haider Raza Rizvi", role: "Speaker" },
-      { name: "Maulana Amber Abedi", role: "Speaker" },
-      { name: "Janab Shakeel Kazmi", role: "Nizamat" },
-      { name: "J. Ashfaq Merchant", role: "Hadees-e-Kisa" },
-      { name: "Anjuman-e-Imamia", role: "Matamdari" },
-      { name: "Anjuman-E-Shamshir-E-Haidery", role: "Co-organizer" },
-    ],
     links: [
       { label: "Instagram", href: "https://www.instagram.com/bibifizza.sa.foundation/" },
       { label: "YouTube", href: "https://youtube.com/@bibifizza.sa.foundation" },
