@@ -278,7 +278,7 @@ export function Work() {
         {shown.map((item, i) => {
           return (
             <Reveal key={item.title} delay={(i % 2) * 80} className="h-full">
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card focus-within:border-primary"><img src={workVisuals[caseStudies.indexOf(item) % workVisuals.length]} alt="" loading="lazy" className="aspect-[21/9] w-full object-cover transition-transform duration-700 group-hover:scale-105" /><div className="flex flex-1 flex-col p-6 sm:p-8">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card focus-within:border-primary"><img src={workVisuals[caseStudies.indexOf(item) % workVisuals.length]} alt="" loading="eager" className="aspect-[21/9] w-full object-cover transition-transform duration-700 group-hover:scale-105" /><div className="flex flex-1 flex-col p-6 sm:p-8">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="eyebrow text-brand-ink">{t(item.category)}</span>
                   {item.own && (
