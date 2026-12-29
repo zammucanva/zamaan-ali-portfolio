@@ -46,7 +46,7 @@ describe("packages", () => {
 describe("proof", () => {
   it("publishes no client quotes and only the three real facts", () => {
     expect(testimonials).toEqual([]);
-    expect(proofFacts.map((fact) => fact.value)).toEqual(["105 / 110", "58", "18"]);
+    expect(proofFacts.map((fact) => fact.value)).toEqual(["110 / 110", "58", "18"]);
   });
 });
 

@@ -215,6 +215,38 @@ export function About() {
   );
 }
 
+
+const visualGallery = [
+  { src: "/visuals/ai-automation.webp", label: "AI Automations" },
+  { src: "/visuals/animation.webp", label: "2D Animation & Motion Graphics" },
+  { src: "/visuals/reels.webp", label: "Reels & Live Streaming" },
+  { src: "/visuals/library-app.webp", label: "Websites & Apps" },
+];
+
+export function VisualGallery() {
+  const { t } = useLanguage();
+  return (
+    <section className="border-b border-border py-14 sm:py-20">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="grid gap-4 sm:grid-cols-2">
+          {visualGallery.map((visual, i) => (
+            <Reveal key={visual.src} delay={(i % 2) * 80}>
+              <figure className="group relative overflow-hidden rounded-2xl border border-border">
+                <img src={visual.src} alt={t(visual.label)} loading="lazy" className="aspect-video w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-5 pt-14 font-display text-xl font-semibold text-white">
+                  {t(visual.label)}
+                </figcaption>
+              </figure>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const workVisuals = ["/visuals/reels.webp", "/visuals/library-app.webp", "/visuals/animation.webp", "/visuals/animation.webp", "/visuals/reels.webp", "/visuals/library-app.webp", "/visuals/ai-automation.webp"];
+
 export function Work() {
   const { t } = useLanguage();
   const [filter, setFilter] = useState<(typeof workCategories)[number]>("All");
@@ -246,7 +278,7 @@ export function Work() {
         {shown.map((item, i) => {
           return (
             <Reveal key={item.title} delay={(i % 2) * 80} className="h-full">
-              <article className="group relative flex h-full flex-col rounded-2xl border border-border bg-card p-6 focus-within:border-primary sm:p-8">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card focus-within:border-primary"><img src={workVisuals[caseStudies.indexOf(item) % workVisuals.length]} alt="" loading="lazy" className="aspect-[21/9] w-full object-cover transition-transform duration-700 group-hover:scale-105" /><div className="flex flex-1 flex-col p-6 sm:p-8">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="eyebrow text-brand-ink">{t(item.category)}</span>
                   {item.own && (
@@ -297,6 +329,7 @@ export function Work() {
                       {t("View details")}
                     </span>
                   </span>
+                </div>
                 </div>
               </article>
             </Reveal>

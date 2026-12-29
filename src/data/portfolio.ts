@@ -57,7 +57,7 @@ export const services = [
 ] as const;
 
 export const recentWork = [
-  "Created 105 Reels and handled live streaming for a foundation.",
+  "Completed all 110 Reels and handled live streaming for a foundation.",
   "Building a commissioned multilingual digital-library app with AI OCR and translation.",
   "Reels, promo and animated-character content for an institute and an AI workshop.",
   "Building Know Your Pill, a medical-education platform.",
@@ -101,13 +101,13 @@ export const caseStudies: CaseStudy[] = [
     title: "Reels + Live Streaming",
     category: "Content & Video",
     description:
-      "Created 105 of 110 planned Reels, with on-site filming, Instagram posting and analytics, and OBS live streaming.",
-    status: "Delivered / ongoing campaign",
+      "Completed all 110 of 110 planned Reels, with on-site filming, Instagram posting and analytics, and OBS live streaming.",
+    status: "Completed — 110/110 Reels",
     need: "Reels and live streaming for the foundation's campaign, with 110 Reels planned.",
     built:
       "On-site filming, Reels creation, Instagram posting and analytics, and OBS live streaming.",
     result:
-      "105 of the 110 planned Reels have been created. The campaign is delivered and ongoing.",
+      "110 of the 110 planned Reels have been created. The campaign is complete.",
   },
   {
     client: "ALMONJI",
@@ -212,13 +212,13 @@ export const showreelScenes: ShowreelScene[] = [
     fact: "Automation Control Room — built, in daily use",
   },
   { kind: "animation", title: "2D Animation", fact: "18-page character production library" },
-  { kind: "reels", title: "Reels & Content", fact: "105 of 110 planned Reels created" },
+  { kind: "reels", title: "Reels & Content", fact: "110 of 110 planned Reels created" },
   { kind: "web", title: "Websites & Apps", fact: "ALMONJI — 58 books, live" },
 ];
 
 /** Proof cards: facts from real work only. */
 export const proofFacts = [
-  { value: "105 / 110", label: "Reels delivered", source: "Bibi Fizza Foundation" },
+  { value: "110 / 110", label: "Reels delivered", source: "Bibi Fizza Foundation" },
   {
     value: "58",
     label: "Books in a live multilingual library",

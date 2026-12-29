@@ -6,7 +6,7 @@ import { Header } from "@/components/site/Header";
 import { Faq, Packages, Proof } from "@/components/site/Extras";
 import { Hero } from "@/components/site/Hero";
 import { Showreel } from "@/components/site/Showreel";
-import { About, Contact, Footer, Process, Services, Sites, Work } from "@/components/site/Sections";
+import { About, Contact, Footer, Process, Services, Sites, VisualGallery, Work } from "@/components/site/Sections";
 
 const title = "Zamaan Ali — AI Automations, Apps, Animation";
 const description =
@@ -48,6 +48,7 @@ function Index() {
           <Hero />
           <Showreel />
           <Services />
+          <VisualGallery />
           <About />
           <Work />
           <Proof />
