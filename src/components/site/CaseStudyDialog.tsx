@@ -61,6 +61,36 @@ export function CaseStudyDialog({
                 {t(item.title)}
               </Dialog.Title>
 
+              {item.logo && (
+                <div className="mt-6 flex items-center gap-4">
+                  <img src={item.logo} alt={t(item.client)} className="size-20 rounded-full border border-border object-cover" />
+                  <div>
+                    <p className="font-display text-xl font-semibold">{t(item.client)}</p>
+                    <p className="text-sm text-muted-foreground">@bibifizza.sa.foundation · Kesar Baug Hall, Dongri, Mumbai</p>
+                    {item.links && (
+                      <p className="mt-2 flex gap-4 text-sm font-medium">
+                        {item.links.map((link) => (
+                          <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="text-brand-ink underline-offset-4 hover:underline">
+                            {link.label}
+                          </a>
+                        ))}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              )}
+              {item.people && (
+                <div className="mt-6">
+                  <p className="eyebrow text-muted-foreground">{t("People")}</p>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {item.people.map((person) => (
+                      <li key={person.name} className="rounded-full bg-accent px-3 py-1.5 text-xs font-medium text-accent-foreground">
+                        {person.name} · {t(person.role)}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               <dl className="mt-7">
                 {parts.map((part) => (
                   <div key={part.label} className="border-t border-border py-5">

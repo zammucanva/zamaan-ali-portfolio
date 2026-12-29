@@ -204,8 +204,11 @@ export function About() {
           {clients.map((client) => (
             <li
               key={client}
-              className="rounded-full border border-border bg-card px-5 py-2.5 text-sm font-medium"
+              className="flex items-center gap-2.5 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-medium"
             >
+              {client === "Bibi Fizza Foundation" && (
+                <img src="/clients/bibi-fizza-logo.jpg" alt="" className="size-7 rounded-full object-cover" />
+              )}
               {client}
             </li>
           ))}
@@ -309,9 +312,27 @@ export function Work() {
                     <ArrowUpRight className="size-5 rtl:-scale-x-100" />
                   </span>
                 </div>
-                <p className="mt-5 flex-1 leading-relaxed text-muted-foreground">
+                <p className="mt-5 leading-relaxed text-muted-foreground">
                   {t(item.description)}
                 </p>
+                {item.logo && (
+                  <div className="mt-5 flex items-center gap-3">
+                    <img src={item.logo} alt={t(item.client)} className="size-14 rounded-full border border-border object-cover" />
+                    <div className="text-sm">
+                      <p className="font-semibold">{t(item.client)}</p>
+                      <p className="text-muted-foreground">@bibifizza.sa.foundation · Kesar Baug Hall, Dongri, Mumbai</p>
+                    </div>
+                  </div>
+                )}
+                {item.people && (
+                  <ul className="mt-5 flex flex-1 flex-wrap content-start gap-2">
+                    {item.people.map((person) => (
+                      <li key={person.name} className="rounded-full bg-accent px-3 py-1.5 text-xs font-medium text-accent-foreground">
+                        {person.name} · {t(person.role)}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div className="mt-7 flex flex-wrap items-center justify-between gap-3">
                   <StatusLabel>{item.status}</StatusLabel>
                   <span className="flex items-center gap-4 text-sm font-medium">
