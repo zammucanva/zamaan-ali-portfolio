@@ -145,7 +145,7 @@ export function Faq() {
       number="08"
       label="FAQ"
       title="Questions, answered honestly."
-      className="bg-primary text-primary-foreground [&_.text-muted-foreground]:text-primary-foreground/80 [&_.text-brand-ink]:text-primary-foreground [&_.border-border]:border-primary-foreground/30"
+      className="bg-surface"
     >
       <Reveal>
         <Accordion type="single" collapsible className="max-w-3xl border-t border-border">
