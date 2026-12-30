@@ -15,10 +15,10 @@ describe("portfolio language rules", () => {
     expect(languageDirection("hi")).toBe("ltr");
   });
   it("uses the corresponding uploaded original logo in each language", () => {
-    expect(logos.en.original_filename).toBe("ashal-productions-english.png");
-    expect(logos.hi.original_filename).toBe("ashal-productions-hindi.png");
-    expect(logos.fa.original_filename).toBe("ashal-productions-farsi.webp");
-    expect(logos.ar.original_filename).toBe("ashal-productions-arabic.webp");
+    expect(logos.en.original_filename).toBe("ashal-english-rectangle.webp");
+    expect(logos.hi.original_filename).toBe("ashal-hindi-rectangle.webp");
+    expect(logos.fa.original_filename).toBe("ashal-farsi-rectangle.webp");
+    expect(logos.ar.original_filename).toBe("ashal-arabic-rectangle.webp");
     expect(new Set(Object.values(logos).map((logo) => logo.asset_id)).size).toBe(4);
   });
 });

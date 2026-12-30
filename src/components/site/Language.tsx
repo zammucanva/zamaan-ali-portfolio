@@ -1,8 +1,8 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-const englishLogo = { url: "/brand/ashal-english-rectangle.webp" };
-const hindiLogo = { url: "/brand/ashal-hindi-rectangle.webp" };
-const farsiLogo = { url: "/brand/ashal-farsi-rectangle.webp" };
-const arabicLogo = { url: "/brand/ashal-arabic-rectangle.webp" };
+const englishLogo = { url: "/brand/ashal-english-rectangle.webp", original_filename: "ashal-english-rectangle.webp" };
+const hindiLogo = { url: "/brand/ashal-hindi-rectangle.webp", original_filename: "ashal-hindi-rectangle.webp" };
+const farsiLogo = { url: "/brand/ashal-farsi-rectangle.webp", original_filename: "ashal-farsi-rectangle.webp" };
+const arabicLogo = { url: "/brand/ashal-arabic-rectangle.webp", original_filename: "ashal-arabic-rectangle.webp" };
 import {
   detectLanguage,
   isLanguage,
