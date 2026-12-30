@@ -47,8 +47,8 @@ export const services = [
   {
     title: "Video, 2D Animation & Motion Graphics",
     items: [
-      "2D character animation — face-match characters, expressions, lip sync",
-      "Motion graphics — logo reveals, animated explainers, kinetic typography",
+      "2D character animation, face-match characters, expressions, lip sync",
+      "Motion graphics, logo reveals, animated explainers, kinetic typography",
       "Animated Reels",
       "Filming and editing, short + long form",
       "OBS live streaming",
@@ -105,7 +105,7 @@ export const caseStudies: CaseStudy[] = [
     category: "Content & Video",
     description:
       "Completed all 110 of 110 planned Reels, with on-site filming, Instagram posting and analytics, and OBS live streaming.",
-    status: "Completed — 110/110 Reels",
+    status: "Completed, 110/110 Reels",
     need: "Reels and live streaming for the foundation's campaign, with 110 Reels planned.",
     built:
       "On-site filming, Reels creation, Instagram posting and analytics, and OBS live streaming.",
@@ -172,12 +172,12 @@ export const caseStudies: CaseStudy[] = [
     category: "Websites & Apps",
     own: "Own product",
     description:
-      "A neuroscience-inspired platform simplifying psychiatric medications and brain mechanisms. Structured content across Cardiology, Pediatrics, Psychiatry, Pharmacology and Anatomy — lessons, 15-part notes, cases, question banks and diagrams.",
+      "A neuroscience-inspired platform simplifying psychiatric medications and brain mechanisms. Structured content across Cardiology, Pediatrics, Psychiatry, Pharmacology and Anatomy, lessons, 15-part notes, cases, question banks and diagrams.",
     status: "In development",
     need: "A neuroscience-inspired platform to simplify psychiatric medications and brain mechanisms.",
     built:
-      "Structured content across Cardiology, Pediatrics, Psychiatry, Pharmacology and Anatomy — lessons, 15-part notes, cases, question banks and diagrams.",
-    result: "In development. There is no public link yet — coming soon.",
+      "Structured content across Cardiology, Pediatrics, Psychiatry, Pharmacology and Anatomy, lessons, 15-part notes, cases, question banks and diagrams.",
+    result: "In development. There is no public link yet, coming soon.",
   },
   {
     client: "AI Team Workflow",
@@ -185,11 +185,11 @@ export const caseStudies: CaseStudy[] = [
     category: "AI Automation",
     own: "Own system",
     description:
-      "A dashboard coordinating AI agents — planning, building, reviewing — across project lanes, with human approval.",
+      "A dashboard coordinating AI agents, planning, building, reviewing, across project lanes, with human approval.",
     status: "Built, in daily use",
     need: "Coordinating several AI agents across project lanes while a human stays in control.",
     built:
-      "A dashboard coordinating AI agents — planning, building, reviewing — across project lanes, with human approval.",
+      "A dashboard coordinating AI agents, planning, building, reviewing, across project lanes, with human approval.",
     result: "Built and in daily use.",
   },
 ];
@@ -218,11 +218,11 @@ export const showreelScenes: ShowreelScene[] = [
   {
     kind: "automation",
     title: "AI Automations",
-    fact: "Automation Control Room — built, in daily use",
+    fact: "Automation Control Room, built, in daily use",
   },
   { kind: "animation", title: "2D Animation", fact: "18-page character production library" },
   { kind: "reels", title: "Reels & Content", fact: "110 of 110 planned Reels created" },
-  { kind: "web", title: "Websites & Apps", fact: "ALMONJI — 58 books, live" },
+  { kind: "web", title: "Websites & Apps", fact: "ALMONJI, 58 books, live" },
 ];
 
 /** Proof cards: facts from real work only. */

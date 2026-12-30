@@ -70,7 +70,7 @@ export function Hero() {
 
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
           {t(
-            "I build AI automations, websites, apps, 2D animation and content systems that help brands grow — from idea to launch.",
+            "I build AI automations, websites, apps, 2D animation and content systems that help brands grow, from idea to launch.",
           )}
         </p>
 

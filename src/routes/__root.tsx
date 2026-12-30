@@ -84,14 +84,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Zamaan Ali — AI Automations, Apps, Animation" },
+      { title: "Zamaan Ali, AI Automations, Apps, Animation" },
       {
         name: "description",
         content:
           "Zamaan Ali of Ashal Productions, Mumbai, builds AI automations, websites, apps, 2D animation and content systems for brands.",
       },
       { name: "author", content: "Zamaan Ali" },
-      { property: "og:title", content: "Zamaan Ali — AI Automations, Apps, Animation" },
+      { property: "og:title", content: "Zamaan Ali, AI Automations, Apps, Animation" },
       {
         property: "og:description",
         content:

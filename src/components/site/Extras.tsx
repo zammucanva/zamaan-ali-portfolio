@@ -47,7 +47,7 @@ export function Proof() {
                   {t(fact.source)}
                   {"href" in fact && (
                     <>
-                      {" — "}
+                      {", "}
                       <a
                         href={fact.href}
                         target="_blank"
@@ -73,7 +73,7 @@ export function Proof() {
               <blockquote className="text-lg leading-relaxed">{t(item.quote)}</blockquote>
               <p className="mt-5 text-sm font-medium">
                 {item.name}
-                {item.role && <span className="text-muted-foreground"> — {t(item.role)}</span>}
+                {item.role && <span className="text-muted-foreground">, {t(item.role)}</span>}
               </p>
             </li>
           ))}
@@ -123,7 +123,7 @@ export function Packages() {
                 href={whatsappUrlWithMessage(t(item.message))}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${t("Get a quote on WhatsApp")} — ${t(item.name)}`}
+                aria-label={`${t("Get a quote on WhatsApp")}, ${t(item.name)}`}
                 className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
               >
                 <MessageCircle className="size-4 shrink-0" />

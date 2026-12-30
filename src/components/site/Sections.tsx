@@ -51,7 +51,7 @@ export function Section({
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <p className="eyebrow text-brand-ink">
-            {number} — {t(label)}
+            {number} · {t(label)}
           </p>
           <h2 className="font-display mt-4 max-w-3xl text-4xl leading-[1.02] font-bold sm:text-6xl">
             {t(title)}
@@ -182,7 +182,7 @@ export function About() {
           </div>
           <p className="font-display text-2xl leading-snug sm:text-3xl">
             {t("I'm Zamaan Ali. I run")} <span className="text-brand-ink">Ashal Productions</span>{" "}
-            {t("from Mumbai — building the systems and making the content, under one roof.")}
+            {t("from Mumbai, building the systems and making the content, under one roof.")}
           </p>
         </Reveal>
         <Reveal delay={100}>
@@ -440,7 +440,7 @@ export function Contact() {
       <div aria-hidden className="hero-glow absolute inset-0" />
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
-          <p className="eyebrow text-brand-ink">09 — {t("Contact")}</p>
+          <p className="eyebrow text-brand-ink">09 · {t("Contact")}</p>
           <h2 className="font-display mt-4 text-[clamp(2.75rem,8vw,6.5rem)] leading-[0.95] font-bold">
             {t("Let's build")}
             <br />

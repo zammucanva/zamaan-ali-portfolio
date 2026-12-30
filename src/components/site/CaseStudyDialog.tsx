@@ -44,7 +44,7 @@ export function CaseStudyDialog({
             <>
               <div className="flex items-start justify-between gap-4">
                 <p className="eyebrow pt-2 text-brand-ink">
-                  {t("Case study")} — {t(item.category)}
+                  {t("Case study")}, {t(item.category)}
                 </p>
                 <Dialog.Close
                   aria-label={t("Close")}

@@ -8,9 +8,9 @@ import { Hero } from "@/components/site/Hero";
 import { Showreel } from "@/components/site/Showreel";
 import { About, Contact, Footer, Process, Services, Sites, VisualGallery, Work } from "@/components/site/Sections";
 
-const title = "Zamaan Ali — AI Automations, Apps, Animation";
+const title = "Zamaan Ali, AI Automations, Apps, Animation";
 const description =
-  "Zamaan Ali of Ashal Productions, Mumbai, builds AI automations, websites, apps, 2D animation and content systems that help brands grow — from idea to launch.";
+  "Zamaan Ali of Ashal Productions, Mumbai, builds AI automations, websites, apps, 2D animation and content systems that help brands grow, from idea to launch.";
 
 // Use the supplied English brand logo for the default social share preview.
 export const Route = createFileRoute("/")({

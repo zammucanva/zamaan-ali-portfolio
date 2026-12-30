@@ -186,7 +186,7 @@ export async function buildProfilePdf(content: ProfileContent): Promise<Blob> {
   ctx.fillRect(rtl ? W - MARGIN - 12 : MARGIN, boxY, 12, boxH);
   ctx.fillStyle = "#ffffff";
   font(700, 20);
-  ctx.fillText(`${content.contactHeading.toUpperCase()} — WhatsApp`, startX(48), boxY + 52);
+  ctx.fillText(`${content.contactHeading.toUpperCase()}, WhatsApp`, startX(48), boxY + 52);
   font(700, 46);
   ctx.fillText(isolate(content.whatsappDisplay), startX(48), boxY + 108);
   ctx.fillStyle = "#cccccc";

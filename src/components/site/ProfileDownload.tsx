@@ -22,7 +22,7 @@ export function ProfileDownloadButton() {
         studio: `Ashal Productions, ${t("Mumbai")}`,
         label: t("Profile"),
         summary: t(
-          "I build AI automations, websites, apps, 2D animation and content systems that help brands grow — from idea to launch.",
+          "I build AI automations, websites, apps, 2D animation and content systems that help brands grow, from idea to launch.",
         ),
         servicesHeading: t("Services"),
         services: services.map((service) => ({
