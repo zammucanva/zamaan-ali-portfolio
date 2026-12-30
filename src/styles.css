@@ -33,10 +33,10 @@
 
 @theme inline {
   --font-display:
-    "Bricolage Grotesque", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui,
+    "Playfair Display", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui,
     sans-serif;
   --font-sans:
-    "Geist", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+    "Newsreader", "Geist", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --color-brand-ink: var(--brand-ink);
   --color-surface: var(--surface);
@@ -85,18 +85,18 @@
 
 /* Light theme: white with the same signature red accent. */
 :root {
-  --radius: 0.875rem;
-  --background: oklch(0.99 0 0);
+  --radius: 0.25rem;
+  --background: oklch(0.965 0.018 85);
   --foreground: oklch(0.18 0 0);
-  --card: oklch(1 0 0);
+  --card: oklch(0.985 0.012 85);
   --card-foreground: oklch(0.18 0 0);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
   --primary: oklch(0.589 0.24 22);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.95 0 0);
+  --secondary: oklch(0.93 0.02 85);
   --secondary-foreground: oklch(0.23 0 0);
-  --muted: oklch(0.95 0 0);
+  --muted: oklch(0.93 0.02 85);
   --muted-foreground: oklch(0.45 0 0);
   --accent: oklch(0.95 0.025 22);
   --accent-foreground: oklch(0.35 0.13 22);
@@ -106,10 +106,10 @@
   --input: oklch(0.18 0 0 / 16%);
   --ring: oklch(0.589 0.24 22);
   --brand-ink: oklch(0.53 0.21 22);
-  --surface: oklch(0.97 0 0);
-  --shadow-glow: 0 18px 50px -18px oklch(0.589 0.24 22 / 30%);
+  --surface: oklch(0.945 0.022 85);
+  --shadow-glow: none;
   --grid-line: oklch(0.18 0 0 / 5%);
-  --slat: oklch(0.93 0 0);
+  --slat: oklch(0.93 0.025 85);
   --slat-edge: oklch(0.18 0 0 / 16%);
   --slat-shine: oklch(1 0 0 / 70%);
   --chart-1: oklch(0.646 0.222 41.116);
@@ -179,7 +179,7 @@
 
 @utility font-display {
   font-family: var(--font-display);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
 }
 
 @utility eyebrow {
@@ -189,20 +189,9 @@
   text-transform: uppercase;
 }
 
-@utility bg-grid {
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 56px 56px;
-}
+@utility bg-grid { background-image: none; }
 
-@utility hero-glow {
-  background: radial-gradient(
-    60% 55% at 78% 18%,
-    color-mix(in oklab, var(--primary) 26%, transparent),
-    transparent 70%
-  );
-}
+@utility hero-glow { background: none; }
 
 /* Shop-shutter slats: a highlight on top of each slat and a dark seam beneath it. */
 @utility shutter-slats {

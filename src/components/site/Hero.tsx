@@ -1,7 +1,7 @@
 import { ArrowUpRight, Pause, Play } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { useLanguage } from "@/components/site/Language";
+import { BrandLogo, useLanguage } from "@/components/site/Language";
 import { ProfileDownloadButton } from "@/components/site/ProfileDownload";
 import { rotatingTitles, WHATSAPP_URL } from "@/data/portfolio";
 
@@ -47,13 +47,14 @@ export function Hero() {
             <bdi dir="ltr">Zamaan Ali.</bdi>
           </h1>
 
-          <div className="sticker mt-8 inline-block rounded-2xl bg-primary px-5 py-3 shadow-glow lg:absolute lg:top-2 lg:end-0 lg:mt-0 lg:max-w-[15rem] lg:px-6 lg:py-5">
+          <div className="sticker mt-8 inline-block rounded-sm bg-primary px-5 py-3 lg:absolute lg:top-2 lg:end-0 lg:mt-0 lg:max-w-[15rem] lg:px-6 lg:py-5">
             <p className="font-display text-lg leading-tight font-bold text-primary-foreground lg:text-2xl">
               {t("Ideas into systems that work.")}
             </p>
           </div>
         </div>
 
+        <div className="mt-10 flex flex-wrap items-center gap-6"><BrandLogo prominent /></div>
         <div className="mt-8 flex flex-wrap items-baseline gap-x-3 gap-y-1 sm:mt-10">
           <span className="font-display text-2xl text-muted-foreground sm:text-4xl">
             {t("I am a")}

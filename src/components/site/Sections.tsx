@@ -50,6 +50,10 @@ export function Section({
     <section id={id} className={cn("border-b border-border py-20 sm:py-28", className)}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
+          <div className="mb-6 flex items-center justify-between gap-4 border-b border-border pb-4">
+            <BrandLogo />
+            <span className="eyebrow text-muted-foreground">Ashal Productions</span>
+          </div>
           <p className="eyebrow text-brand-ink">
             {number} · {t(label)}
           </p>
@@ -440,6 +444,7 @@ export function Contact() {
       <div aria-hidden className="hero-glow absolute inset-0" />
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
+          <div className="mb-8"><BrandLogo prominent /></div>
           <p className="eyebrow text-brand-ink">09 · {t("Contact")}</p>
           <h2 className="font-display mt-4 text-[clamp(2.75rem,8vw,6.5rem)] leading-[0.95] font-bold">
             {t("Let's build")}

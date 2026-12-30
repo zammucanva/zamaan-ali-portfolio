@@ -64,8 +64,8 @@ export function BrandLogo({ prominent = false }: { prominent?: boolean }) {
       fetchPriority={prominent ? "auto" : "high"}
       className={
         prominent
-          ? "block h-auto w-64 max-w-full rounded-xl object-contain"
-          : "block h-12 w-[54px] shrink-0 rounded-md object-contain"
+          ? "block h-auto w-80 max-w-full rounded-sm border border-border object-contain"
+          : "block h-16 w-[72px] shrink-0 rounded-sm object-contain"
       }
       data-language-logo={language}
     />
