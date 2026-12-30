@@ -27,7 +27,7 @@ export function Proof() {
       number="04"
       label="Proof"
       title="Proof, not promises."
-      className="bg-surface"
+      className="bg-primary text-primary-foreground [&_.text-muted-foreground]:text-primary-foreground/80 [&_.text-brand-ink]:text-primary-foreground [&_.border-border]:border-primary-foreground/30"
     >
       <p className="-mt-6 mb-8 max-w-2xl text-muted-foreground sm:-mt-8">
         {t(
@@ -38,7 +38,7 @@ export function Proof() {
         {proofFacts.map((fact, i) => (
           <li key={fact.label}>
             <Reveal delay={i * 80} className="h-full">
-              <div className="flex h-full flex-col rounded-2xl border border-border bg-card p-7 sm:p-8">
+              <div className="flex h-full flex-col rounded-sm border border-primary-foreground/30 bg-transparent p-7 sm:p-8">
                 <p className="font-display text-6xl leading-none font-bold text-brand-ink sm:text-7xl">
                   <bdi dir="ltr">{fact.value}</bdi>
                 </p>
@@ -69,7 +69,7 @@ export function Proof() {
       {testimonials.length > 0 ? (
         <ul className="mt-4 grid gap-4 md:grid-cols-2">
           {testimonials.map((item) => (
-            <li key={item.quote} className="rounded-2xl border border-border bg-card p-7 sm:p-8">
+            <li key={item.quote} className="rounded-sm border border-primary-foreground/30 bg-transparent p-7 sm:p-8">
               <blockquote className="text-lg leading-relaxed">{t(item.quote)}</blockquote>
               <p className="mt-5 text-sm font-medium">
                 {item.name}
@@ -94,7 +94,7 @@ export function Packages() {
       <div className="grid gap-4 lg:grid-cols-3">
         {packages.map((item, i) => (
           <Reveal key={item.name} delay={i * 80} className="h-full">
-            <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-7 transition-colors duration-300 hover:border-primary sm:p-8">
+            <article className="flex h-full flex-col rounded-sm border border-primary-foreground/30 bg-transparent p-7 transition-colors duration-300 hover:border-primary sm:p-8">
               <p className="eyebrow text-brand-ink">0{i + 1}</p>
               <h3 className="font-display mt-3 text-3xl leading-tight font-bold">{t(item.name)}</h3>
 
@@ -145,7 +145,7 @@ export function Faq() {
       number="08"
       label="FAQ"
       title="Questions, answered honestly."
-      className="bg-surface"
+      className="bg-primary text-primary-foreground [&_.text-muted-foreground]:text-primary-foreground/80 [&_.text-brand-ink]:text-primary-foreground [&_.border-border]:border-primary-foreground/30"
     >
       <Reveal>
         <Accordion type="single" collapsible className="max-w-3xl border-t border-border">

@@ -33,10 +33,10 @@
 
 @theme inline {
   --font-display:
-    "Playfair Display", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui,
+    "Bricolage Grotesque", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui,
     sans-serif;
   --font-sans:
-    "Newsreader", "Geist", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+    "Geist", "Noto Sans Devanagari", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --color-brand-ink: var(--brand-ink);
   --color-surface: var(--surface);
@@ -147,7 +147,7 @@
   --ring: oklch(0.589 0.24 22);
   --brand-ink: oklch(0.72 0.19 22);
   --surface: oklch(0.14 0 0);
-  --shadow-glow: 0 18px 60px -18px oklch(0.589 0.24 22 / 30%);
+  --shadow-glow: none;
   --grid-line: oklch(1 0 0 / 4.5%);
   --slat: oklch(0.21 0 0);
   --slat-edge: oklch(0 0 0 / 55%);
@@ -179,7 +179,7 @@
 
 @utility font-display {
   font-family: var(--font-display);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.03em;
 }
 
 @utility eyebrow {
