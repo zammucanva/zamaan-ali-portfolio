@@ -128,6 +128,7 @@ export const caseStudies: CaseStudy[] = [
     built:
       "A reader with original page images, Google sign-in, an AI OCR + translation pipeline, admin upload and member accounts.",
     result: "58 books are live at almonji.net. Phase 2 is in progress.",
+    logo: "/clients/almonji-logo.png",
     href: "https://almonji.net",
   },
   {

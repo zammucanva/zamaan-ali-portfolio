@@ -248,7 +248,7 @@ export function VisualGallery() {
   );
 }
 
-const workVisuals = ["/clients/bibi-fizza-youtube-banner.jpg", "/visuals-cc/library-app.webp", "/visuals-cc/workshop.webp", "/visuals-cc/animation.webp", "/visuals-cc/editing.webp", "/visuals-cc/medical.webp", "/visuals-cc/ai-automation.webp"];
+const workVisuals = ["/clients/bibi-fizza-youtube-banner.jpg", "/clients/almonji-banner.jpg", "/visuals-cc/workshop.webp", "/visuals-cc/animation.webp", "/visuals-cc/editing.webp", "/visuals-cc/medical.webp", "/visuals-cc/ai-automation.webp"];
 
 export function Work() {
   const { t } = useLanguage();
