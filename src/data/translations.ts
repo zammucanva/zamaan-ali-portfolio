@@ -23,6 +23,7 @@ export function detectLanguage(preferred: readonly string[]): Language {
 
 // Each row preserves the complete English source and supplies all three translations.
 export const translationRows: [string, string, string, string][] = [
+  ["Photos", "तस्वीरें", "عکس‌ها", "الصور"],
   ["People", "लोग", "افراد", "الأشخاص"],
   ["Speaker", "वक्ता", "سخنران", "المتحدث"],
   ["Nizamat", "निज़ामत", "نظامت", "النظامة"],

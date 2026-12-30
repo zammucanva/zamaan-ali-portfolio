@@ -220,10 +220,10 @@ export function About() {
 
 
 const visualGallery = [
-  { src: "/visuals/ai-automation.webp", label: "AI Automations" },
-  { src: "/visuals/animation.webp", label: "2D Animation & Motion Graphics" },
-  { src: "/visuals/reels.webp", label: "Reels & Live Streaming" },
-  { src: "/visuals/library-app.webp", label: "Websites & Apps" },
+  { src: "/visuals-cc/ai-automation.webp", label: "AI Automations" },
+  { src: "/visuals-cc/animation.webp", label: "2D Animation & Motion Graphics" },
+  { src: "/visuals-cc/streaming.webp", label: "Reels & Live Streaming" },
+  { src: "/visuals-cc/library-app.webp", label: "Websites & Apps" },
 ];
 
 export function VisualGallery() {
@@ -248,7 +248,7 @@ export function VisualGallery() {
   );
 }
 
-const workVisuals = ["/visuals/reels.webp", "/visuals/library-app.webp", "/visuals/animation.webp", "/visuals/animation.webp", "/visuals/reels.webp", "/visuals/library-app.webp", "/visuals/ai-automation.webp"];
+const workVisuals = ["/clients/bibi-fizza-youtube-banner.jpg", "/visuals-cc/library-app.webp", "/visuals-cc/workshop.webp", "/visuals-cc/animation.webp", "/visuals-cc/editing.webp", "/visuals-cc/medical.webp", "/visuals-cc/ai-automation.webp"];
 
 export function Work() {
   const { t } = useLanguage();
@@ -485,7 +485,10 @@ export function Footer() {
           <BrandLogo prominent />
           <p className="font-display text-lg font-semibold">Ashal Productions, {t("Mumbai")}</p>
         </div>
-        <p className="eyebrow text-muted-foreground">Zamaan Ali</p>
+        <p className="text-xs text-muted-foreground">
+          Zamaan Ali · {t("Photos")}:{" "}
+          <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">Pexels</a>
+        </p>
       </div>
     </footer>
   );
