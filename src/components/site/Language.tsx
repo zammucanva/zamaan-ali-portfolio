@@ -1,8 +1,8 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import englishLogo from "@/assets/ashal-english.png.asset.json";
-import hindiLogo from "@/assets/ashal-hindi.png.asset.json";
-import farsiLogo from "@/assets/ashal-farsi.webp.asset.json";
-import arabicLogo from "@/assets/ashal-arabic.webp.asset.json";
+const englishLogo = { url: "/brand/ashal-english-rectangle.webp" };
+const hindiLogo = { url: "/brand/ashal-hindi-rectangle.webp" };
+const farsiLogo = { url: "/brand/ashal-farsi-rectangle.webp" };
+const arabicLogo = { url: "/brand/ashal-arabic-rectangle.webp" };
 import {
   detectLanguage,
   isLanguage,
@@ -58,14 +58,14 @@ export function BrandLogo({ prominent = false }: { prominent?: boolean }) {
     <img
       src={logos[language].url}
       alt="Ashal Productions"
-      width={866}
-      height={768}
+      width={1200}
+      height={973}
       loading={prominent ? "lazy" : "eager"}
       fetchPriority={prominent ? "auto" : "high"}
       className={
         prominent
-          ? "block h-auto w-80 max-w-full rounded-sm border border-border object-contain"
-          : "block h-16 w-[72px] shrink-0 rounded-sm object-contain"
+          ? "block h-auto w-80 max-w-full object-contain"
+          : "block h-14 w-[69px] shrink-0 object-contain"
       }
       data-language-logo={language}
     />
